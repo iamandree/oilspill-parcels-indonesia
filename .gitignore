@@ -1,0 +1,5 @@
+data/
+*.nc
+*.zarr/
+__pycache__/
+.ipynb_checkpoints/
